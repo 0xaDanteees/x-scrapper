@@ -1,0 +1,18 @@
+# Logs
+logs/
+
+# Auth
+auth.json
+
+# Env
+*.env
+env/
+
+# Playwright
+playwright
+
+# Python
+__pycache__
+
+#json
+*.json
